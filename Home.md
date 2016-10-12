@@ -16,26 +16,16 @@ Conteúdo:
 1. Descrição 
 2. Principais features 
 3. Objetivo 
-4. Pré-requisitos
-
-5. Instalação
-
-6. Linguagens de Programação
-
-7. Equipe de desenvolvimento
-
-8. Descrição da evolução do sistema
-
-9. Frameworks
-
-10. Ferramentas
-
-11. Módulos
-
-12. Padrões de Projeto
-
-13. Arquitetura
-
+4. Pré-requisitos 
+5. Instalação 
+6. Linguagens de Programação 
+7. Equipe de desenvolvimento 
+8. Descrição da evolução do sistema 
+9. Frameworks 
+10. Ferramentas 
+11. Módulos 
+12. Padrões de Projeto 
+13. Arquitetura 
 14. Referências
 
 
