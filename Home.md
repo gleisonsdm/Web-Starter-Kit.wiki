@@ -164,5 +164,13 @@ Para realizar a instalação do Web Started Kit, basta utilizar clonar o reposit
 
 Ao entrar no diretório "web-starter-kit" gerado, encontramos os seguintes arquivos e pastas:
 
+Arquivo / Pasta | Descrição das informações
+--------- | -------
+readme.md | versão resumida da documentação oficial;
+license | informações sobre licença (Apache 2.0);
+package.json | lista metadados e de dependências do projeto;
+gulpfile.js | arquivo de automatização que contém configurações necessárias para executar as tarefas do Gulp;
+app | diretório onde todos os códigos não minimizados ficarão.
+
 
 
