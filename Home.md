@@ -84,6 +84,7 @@ O Guia de Estilos pode ser encontrado no diretório app/styleguide e está inter
 ![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%201%20-%20%C3%8Dcones%20de%20Destaque%20no%20Guia%20de%20Estilos%20do%20Web%20Starter%20Kit.png)
 > *Imagem 1 - Ícones de Destaque no Guia de Estilos do Web Starter Kit*
 
+
 ---
 
 ##3. Objetivo 
@@ -133,6 +134,7 @@ O comando gulp server ativará o BrowserSync que está incorporado e configurado
 ![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%202%20-%20P%C3%A1gina%20HTML%20com%20servidor%20HTTP.png)
 > *Imagem 2 - Página HTML com servidor HTTP*
 
+
 O BrowserSync também é responsável por monitorar as mudanças realizadas, incluindo HTML, folhas de estilo e imagens. Quando algum desses arquivos é modificado, o BrowserSync executa a tarefa especificada no gulpfile.js.
 Depois de executar o comando gulp serve, é possível que o sistema exiba uma mensagem de que o BrowserSync não foi encontrado. Se isso ocorrer, basta instalar o arquivo manualmente, através do comando: 
 
@@ -149,6 +151,7 @@ E para obter um feedback sobre a velocidade de execução do projeto, usa-se o c
 
 ![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%203%20-%20P%C3%A1gina%20de%20velocidade%20de%20execu%C3%A7%C3%A3o%20do%20projeto.png) 
 > *Imagem 3 - Página de velocidade de execução do projeto*
+
 
 Para publicar o site, o comando a seguir deve ser executado, sendo responsável executar as tarefas do Gulp e compilar o projeto em um pacote distribuível dentro de um diretório denominado dist/. Após seguir esses passos o site já estará pronto para ser enviado ao cliente.
 
@@ -229,12 +232,28 @@ Desde o dia 6 de abril de 2014, até o dia 2 de outubro de 2016, a ferramenta te
 ![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%204%20-%20quantidade%20de%20membros%20colaboradores%20por%20tempo.png)
 > *Imagem 4 - quantidade de membros colaboradores por tempo* 
 
+
 Com relação aos membros desenvolvedores, os dois principais, com respectivamente 234 e 90 contribuições, foram os usuários Addy Osmani e Sindre Sorhus. Os outros 68 contribuidores contribuíram variando entre 1 e 18 relatos para adição ou modificação da ferramenta.
 
 ![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%205%20-%20contribui%C3%A7%C3%A3o%20x%20tempo%20do%20usu%C3%A1rio%20mais%20colaborativo.png)
 > *Imagem 5 - contribuição x tempo do usuário mais colaborativo* 
 
+
 ![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%206%20-%20contribui%C3%A7%C3%A3o%20x%20tempo%20do%20segundo%20usu%C3%A1rio%20mais%20colaborativo.png)
 > *Imagem 6 - contribuição x tempo do segundo usuário mais colaborativo* 
+
+---
+
+##8. Descrição da evolução do sistema 
+
+Abaixo, uma breve descrição das principais Releases do software, sendo que a cada Release pode-se acompanhar a evolução do projeto: 
+* Release 0.6.0 : Nesta release, Web Started Kit foi completamente refatorado e repensado para utilizar o material Design Lite. O modelo padronizado é o modelo apenas textual, que acompanha o material Design Spec e é testado para integração a diversos dispositivos. Você pode utilizar números dos templates MDL ou customizar o design default para que a aplicação que está sendo desenvolvida possa atender as necessidades propostas.
+* 0.6.1 : Esta release de manutenção corrige diversos erros, entre eles pode se destacar:
+** Substituição de minifiers (compressores) obsoletos com 'gulp-cssnano' e 'gulp-htmlmin'.
+** Atualização dos comandos doc para explicar as diferenças SW na configuração sw-precache.
+** Correção da localização dos arquivos main.js e main.css
+** Não utilização de importações de módulo que não são realmente utilizadas no projeto.
+* 0.6.3 : Esta release que permite o Download da ferramenta. Nesta release, vale destacar as múltiplas correções que permitem configurar a relação trabalho servidor. Outro avanço importante foi a criação de mecanismos que evitam a criação de scripts em um nível acima da raiz do projeto.
+* 0.6.4 : Última release com os códigos atualizados disponíveis, permite fazer o Download da última versão estável da ferramenta.
 
 
