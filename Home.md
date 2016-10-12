@@ -325,16 +325,65 @@ scripts: Arquivos de processamento javascript necessários a ferramenta (possui 
 * images: Arquivos visuais (imagens) utilizadas pela ferramenta estão agrupados aqui.
 * touch: Imagens com o propósito de ser utilizadas em alguns dispositivos como icones são agrupados aqui. 
 
-* diretório base | 
-  * app | 
-    * imagens | 
-      * touch | 
-    * scripts | 
-      * sw | 
-    * styles | 
-  * docs | 
 
+###Árvore de Diretórios 
 
+* diretório base
+  * app
+    * imagens
+      * touch
+    * scripts
+      * sw
+    * styles
+  * docs
+
+---
+
+##12. Padrões de Projeto
+
+Dentre as características desejáveis a Padrões de Projeto presentes no software, pode-se citar por exemplo a generalidade, que preza para que um padrão possa possibilitar usos tirando proveito de características da solução proposta. 
+
+Além disto, a abstração dos problemas conhecidos no domínio é claramente uma preocupação. Utilizando-se funções simples com um propósito específico, é possível abstrair problemas recorrentes durante o desenvolvimento web para criar soluções de alto nível. 
+
+O nível de detalhamento necessário para utilizar o sistema pode ser devidamente explorado. Arquivos contendo como utilizar a ferramenta de forma simples podem ser encontrados, assim como é possível compreender como a ferramenta funciona. 
+
+---
+##13. Arquitetura 
+
+O Web Starter Kit utiliza a tecnologia cliente/servidor. Neste tipo de arquitetura, o processamento da informação é dividido em módulos ou processos distintos. Um processo é responsável pela manutenção da informação (servidores) e outros responsáveis pela obtenção dos dados (os clientes). 
+
+Os processos cliente enviam pedidos para o processo servidor, e este por sua vez processa e envia os resultados dos pedidos. O servidor é composto normalmente pelos sistemas mais pesados da rede, tais como o banco de dados. Graças a possibilidade do uso de múltiplos e diferentes dispositivos para edição e acesso à páginas HTML propiciado pelo Web Starter Kit, as máquinas clientes que rodam as aplicações podem ser desktop, celulares, tablets, notebooks, entre outros. 
+
+A imagem a seguir mostra a arquitetura simplificada da ferramenta, estando baseado em uma Camada Cliente, composta pelo desenvolvedor e usuários da aplicação, uma Camada de Aplicação, onde o Servidor WEB está localizado, e uma camada de Dados, onde todas as informações armazenadas estão localizadas. 
+
+![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%207%20-%20Arquitetura%20Cliente-Servidor.png)
+> *Imagem 7 - Arquitetura Cliente-Servidor*
+
+###13.1. Modelo de Visão 4+1: 
+
+A arquitetura da ferramenta se baseia no Modelo de Visão 4+1, sendo elas: 
+
+Visão Lógica: mostra as principais abstrações no sistema, como objetos ou classes de objetos. A definição de objetos com finalidades específicas (como citado na descrição) mostra a lógica com as quais a ferramenta foi desenvolvida. 
+
+Visão de Processo: mostra em tempo de execução como o sistema é composto por processos de interação. A ferramenta se propõe a conseguir reduzir o tempo de execução mas permitindo a utilização de recursos completos. 
+
+Visão de Desenvolvimento: mostra como o software é decomposto para o desenvolvimento. Por ser uma ferramenta bem modularizada e com usos bem definidos (como é descrito neste documento). 
+
+Visão Física: mostra o hardware do sistema e como os componentes do software são distribuídos entre os processadores do sistema. Neste caso, parte da computação necessária é efetuada remotamente em um servidor. 
+
+Cenários: casos de uso relacionados à aplicação. O usuário define um uso e consegue testar a ferramenta em tempo real, sem a necessidade de sequer atualizar a página. 
+
+###13.2. Padrão de Arquitetura 
+
+O padrão de Modelo-Visão-Controlador separa a interação dos dados do sistema. O sistema é estruturado em três componentes lógicos que interagem entre si.  
+
+* Componente Modelo: gerencia o sistema de dados e as operações relacionadas a eles;
+* Componente Visão: define e gerencia como os dados são apresentados ao usuário;
+* Componente Controlador: gerencia a interação do usuário e passa essas interações para a Visão e o Modelo.
+
+![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%208%20-%20A%20arquitetura%20de%20aplica%C3%A7%C3%B5es%20web%20usando%20o%20padr%C3%A3o%20MVC.png)
+> *Imagem 8 - A arquitetura de aplicações web usando o padrão MVC 
+http://images.slideplayer.com.br/11/3449504/slides/slide_6.jpg*
 
 
 
