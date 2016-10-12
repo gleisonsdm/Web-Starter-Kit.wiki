@@ -1,15 +1,18 @@
-
 # Web Starter Kit
+
+---
 
 ## Feito por: 
 
 ![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Figura%200%20(capa).png)
 
+---
 
 ##Resumo:
 
 Uma ferramenta que facilite o desenvolvimento web, não sendo um framework mas sim auxiliando o desenvolvimento de software em um ambiente web, onde conseguir compreender as tarefas do servidor pode ser complexo dadas as demandas dos cliente. Com estes e outros propósitos, a ferramenta Web Starter Kit do Google permite programar de forma simples e eficiente, utilizando-se desde estilos de páginas padronizados a até atualização automática (dispensando o tradicional f5) e permitir o uso de ferramentas de compatibilidade com diversos navegadores / dispositivos.
 
+---
 
 ##Conteúdo:
 
@@ -28,6 +31,7 @@ Uma ferramenta que facilite o desenvolvimento web, não sendo um framework mas s
 13. Arquitetura 
 14. Referências
 
+---
 
 ##1. Descrição:
 
@@ -41,6 +45,7 @@ O Web Starter Kit é inspirado no HTML5 Boilerplate e Yeoman, a partir da combin
 
 Além disso, ele engloba um conjunto de ferramentas para facilitar o desenvolvimento, incluindo ferramentas de teste sincronizado, recarregador automático de navegadores (live reloader), analisador de JavaScript, compilador de Sass, minizador CSS e um otimizador de imagens. Assim como o Yeoman, essas ferramentas vem pré-configuradas, então, podemos começar o desenvolvimento sem gastar tempo, tendo de configurá-las. 
 
+---
 
 ##2. Principais features 
 
@@ -77,7 +82,9 @@ O Web Starter Kit provê um Guia de Estilos para auxiliar o desenvolver a começ
 O Guia de Estilos pode ser encontrado no diretório app/styleguide e está interconectado às folhas de estilos. Dessa forma, podemos ver o Guia de Estilos evoluindo de acordo com que as folhas de estilos são atualizadas. 
 
 ![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%201%20-%20%C3%8Dcones%20de%20Destaque%20no%20Guia%20de%20Estilos%20do%20Web%20Starter%20Kit.png)
+> *Imagem 1 - Ícones de Destaque no Guia de Estilos do Web Starter Kit*
 
+---
 
 ##3. Objetivo 
 
@@ -87,8 +94,9 @@ Esta ferramenta permite explorar funcionalidades presentes em diversos dispositi
 
 Explorar funcionalidades de diferentes dispositivos no projeto permite aos desenvolvedores agregar valor e qualidade, sendo este um objetivo importante, permitir ao programador criar códigos legíveis e de fácil compreensão mesmo este código sendo utilizado em uma aplicação complexa. 
 
+---
 
-##Pré-requisitos 
+##4. Pré-requisitos 
 
 ###4.1. Ferramentas 
 
@@ -123,7 +131,7 @@ O Gulp é um executador de tarefas que as automatiza durante o desenvolvimento, 
 O comando gulp server ativará o BrowserSync que está incorporado e configurado no arquivo gulpfile.js. Essa ferramenta permite que o usuário teste sites entre diversos navegadores. Com o BrowserSync, a interação do usuário, como a rolagem, cliques e preenchimento de campos de formulário, será refletida, em tempo real, entre todos os aparelhos conectados. O BrowseSync também inclui um servidor HTTP. Ao executar esse comando, é possível ter acesso ao endereço localhost onde o site poderá ser acessado. 
 
 ![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%202%20-%20P%C3%A1gina%20HTML%20com%20servidor%20HTTP.png)
-
+> *Imagem 2 - Página HTML com servidor HTTP*
 
 O BrowserSync também é responsável por monitorar as mudanças realizadas, incluindo HTML, folhas de estilo e imagens. Quando algum desses arquivos é modificado, o BrowserSync executa a tarefa especificada no gulpfile.js.
 Depois de executar o comando gulp serve, é possível que o sistema exiba uma mensagem de que o BrowserSync não foi encontrado. Se isso ocorrer, basta instalar o arquivo manualmente, através do comando: 
@@ -140,7 +148,7 @@ E para obter um feedback sobre a velocidade de execução do projeto, usa-se o c
 
 
 ![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%203%20-%20P%C3%A1gina%20de%20velocidade%20de%20execu%C3%A7%C3%A3o%20do%20projeto.png) 
-
+> *Imagem 3 - Página de velocidade de execução do projeto*
 
 Para publicar o site, o comando a seguir deve ser executado, sendo responsável executar as tarefas do Gulp e compilar o projeto em um pacote distribuível dentro de um diretório denominado dist/. Após seguir esses passos o site já estará pronto para ser enviado ao cliente.
 
@@ -157,6 +165,8 @@ Atualmente o Web Starter Kit suporta as duas últimas versões de cada navegador
 * Opera
 * Internet Explorer 9+ 
 
+---
+
 ##5. Instalação
 Para realizar a instalação do Web Started Kit, basta utilizar clonar o repositório correspondente à ferramenta do Git Hub, através do seguinte comando: 
 
@@ -171,7 +181,51 @@ license | informações sobre licença (Apache 2.0);
 package.json | lista metadados e de dependências do projeto;
 gulpfile.js | arquivo de automatização que contém configurações necessárias para executar as tarefas do Gulp;
 app | diretório onde todos os códigos não minimizados ficarão.
+>  Tabela 1 - conteúdo geral do diretório web-starter-kit 
 
-"Fonte:"Tabela 1 - conteúdo geral do diretório web-starter-kit
+Analisando internamente a pasta app, temos o seguinte conteúdo:
+
+Arquivo / Pasta | Descrição das informações
+--------- | ------- 
+apple-touch-icon-precomposed.png
+favicon.ico |  ícones de favoritos;
+humans.txt | informações sobre a equipe de produção do projeto;
+robots.txt | configuração para robôs de busca;
+manifest.webapp | metadados do projeto;
+fonts | pasta de arquivos de fontes a serem importadas via @font-face;
+images | pasta de arquivos de imagens;
+scripts | pasta de arquivos JavaScript;
+styles | pasta de arquivos de CSS e SCSS;
+styleguide | pasta de arquivos do Guia de Estilos.
+> *Tabela 2 - conteúdo do diretório web-starter-kit/app*
+
+Com relação à pasta styles, existem dois arquivos css e uma pasta de componentes, como pode ser visto a seguir: 
+
+Arquivo / Pasta | Descrição das informações
+--------- | ------- 
+h5bp.css  | o CSS base do HTML5 Boilerplate com algumas normatizações;
+main.css  | folha de estilos principal;
+components | pasta com módulos de CSS
+> *Tabela 3 - conteúdo do diretório web-starter-kit/styles*
+
+
+##6. Linguagem de Programação
+Dentre as linguagens utilizadas, podem ser citadas as seguintes:
+* HTML (HyperText Markup Language) : Linguagem de marcação utilizada para produzir programas em interface web.
+* CSS (Cascading Style Sheets) : Linguagem utilizada para definir o estilo de páginas escritas em uma linguagem de marcação.
+* JavaScript : Uma linguagem de programação interpretada. Comumente utilizada para retratar e executar eventos complexos.
+
+##7. Equipe de desenvolvimento 
+
+Para que uma pessoa seja considerada contribuidora e desenvolvedora no projeto, ela deve criar uma “issue”, ou seja, reportar um problema encontrado por ele na página https://github.com/google/web-starter-kit/issues. Cada relatório enviado deve trazer uma justificativa sobre o porquê de se incluir determinado código/função e/ou modificar outro. O Web Starter Kit é um projeto opinativo e, como tal, os relatos enviados que adicionam suporte com opções alternativas para o que já está prescrito não são garantidos, devendo ser validados. 
+
+Com base em razões de legalidade, todos os contribuidores devem assinar os termos de licença do contribuidores, sendo para indivíduos ou corporações, antes que o que foi proposto seja aceito. 
+
+Desde o dia 6 de abril de 2014, até o dia 2 de outubro de 2016, a ferramenta teve a colaboração de 70 membros para auxiliar no desenvolvimento. O gráfico abaixo mostra a quantidade de contribuições por tempo.
+
+![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%204%20-%20quantidade%20de%20membros%20colaboradores%20por%20tempo.png)
+> *Imagem 4 - quantidade de membros colaboradores por tempo* 
+
+
 
 
