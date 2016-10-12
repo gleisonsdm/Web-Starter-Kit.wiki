@@ -256,4 +256,60 @@ Abaixo, uma breve descrição das principais Releases do software, sendo que a c
   * 0.6.3 : Esta release que permite o Download da ferramenta. Nesta release, vale destacar as múltiplas correções que permitem configurar a relação trabalho servidor. Outro avanço importante foi a criação de mecanismos que evitam a criação de scripts em um nível acima da raiz do projeto.
 * 0.6.4 : Última release com os códigos atualizados disponíveis, permite fazer o Download da última versão estável da ferramenta.
 
+---
 
+##9. Frameworks 
+
+Dentre os principais frameworks, podemos citar os seguintes: 
+
+###9.1: Polymer:
+
+![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/imagem6_2.jpg)
+
+O Polymer auxilia a proporcionar ao usuário experiências no que diz respeito ao potencial da plataforma web. Polymer é responsável pela criação da maioria dos componentes Web, com uma nova e poderosa funcionalidade da plataforma para estender HTML e facilitar na criação de aplicativos.
+
+###9.2. AngularJs:
+
+![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/imagem6_1.png)
+
+Angular.js é um plugin que permite ao desenvolvedor criar aplicações web inteligentes e dinâmicas. Ele modifica o HTML e permite estender sua sintaxe para criar componentes interativos em uma aplicação de forma simples e clara.
+
+	<!doctype html>
+	<html ng-app>
+	  <head>
+	    <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.5.8/angular.min.js"></script>
+	  </head>
+	  <body>
+	    <div>
+	      <label>Name:</label>
+	      <input type="text" ng-model="yourName" placeholder="Enter a name here">
+	      <hr>
+	      <h1>Hello {{yourName}}!</h1>
+	    </div>
+	  </body>
+	</html>
+
+
+---
+
+##10. Ferramentas
+
+* Boilerplate responsivo
+O Web Started Kit possui um arquivo HTML e um CSS inicial que é utilizado como base para o desenvolvimento de projetos. O HTML inclui algumas meta-tags e snippets úteis pré-prontos como Google Analytics, por exemplo.
+* Guia de Estilos
+O Guia de Estilos é utilizado para auxiliar na documentação dos componentes do sistema através de opções de tipografia, cores, botões, grids,  tabelas, etc.
+* Recarga de dados presentes no browser em tempo real
+O Web Started Kit possibilita que todo documento seja recarregado no browser automaticamente enquanto editado.
+* Sincronização multi-dispositivo
+Todos os seus dispositivos ficam conectados na mesma rede local, de forma que possibilite a sincronização simultânea dos navegadores, observado através de cliques, scrolls, formulários e reload. 
+
+* Otimização de Performance
+Minificação de JS, CSS, HTML e Imagens em uma ferramenta só. 
+* JSHint
+JSHint é uma ferramenta que analisa determinado código JavaScript para verificar possíveis problemas com sua lógica, aplicando as práticas recomendadas de codificação. A ferramenta é executada sempre que o projeto é compilado ou, se estiver executando o gulp server, sempre que uma alteração em um arquivo JavaScript é realizada.
+* Suporte a SASS
+Enquanto o comando serve estiver sendo executado, qualquer alteração realizada em qualquer arquivo Sass no projeto será compilada no CSS e prefixada. Depois disso, a página será recarregada com o Live Reload.
+
+---
+
+##11. Módulos
