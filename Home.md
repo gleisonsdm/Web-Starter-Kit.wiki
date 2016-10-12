@@ -85,4 +85,61 @@ A ferramenta Web Starter Kit foi criada pela Google com o objetivo de proporcion
 
 Esta ferramenta permite explorar funcionalidades presentes em diversos dispositivos e ambientes de execução, visando assim facilitar ao programador o acesso a funcionalidades que não estão disponíveis de forma trivial. 
 
-Explorar funcionalidades de diferentes dispositivos no projeto permite aos desenvolvedores agregar valor e qualidade, sendo este um objetivo importante, permitir ao programador criar códigos legíveis e de fácil compreensão mesmo este código sendo utilizado em uma aplicação complexa.
+Explorar funcionalidades de diferentes dispositivos no projeto permite aos desenvolvedores agregar valor e qualidade, sendo este um objetivo importante, permitir ao programador criar códigos legíveis e de fácil compreensão mesmo este código sendo utilizado em uma aplicação complexa. 
+
+
+##Pré-requisitos 
+
+###4.1. Ferramentas 
+
+Para utilizar o Google Web Starter Kit é necessário baixar os arquivos do repositório do Google, mas é aconselhável que algumas ferramentas sejam instaladas, de forma a explorar melhor os recursos do mesmo. Dentre as ferramentas a serem instaladas: 
+
+Git : utiliza-se o github para obter o código através de uma clonagem do repositório, através do pacote Zip. Para tal, basta utilizar o comando git clone no prompt de comando, seguinte da url correspondente ao repositório. Caso o aplicativo do GitHub seja utilizado, basta apertar o botão Clone in Desktop, na página do repositório. 
+
+Node.js : algumas das ferramentas utilizadas no Web Starter Kit são para Node.js, como o JSLinter, sendo instaladas através do Node Package Manager (NPM). Para instalar o node, basta acessar a página oficial nodeJS.org e realizar a instalação do mesmo, em sua última versão. 
+
+Para verificar se a ferramenta já está instalada no computador, basta digitar o seguinte comando no terminal ou cmd: 
+
+	node -v 
+
+Esse comando retorna a versão do node instalada no computador. Caso ela esteja atualizada com relação à última versão lançada isso já será suficiente. Caso contrário, basta instalar a nova versão através da página oficial nodeJS.org. 
+
+Ruby e Sass : o Web Starter Kit usa o gulp-ruby-sass para compilar o Sass em CSS, o que requer tanto o Ruby quanto o Sass para funcionar. Caso o Sistema Operacional utilizado seja o OS X ou Linux, o Ruby já deve estar instalado na máquina. Caso seja Windows, basta usar o RubyInstaller para instalar o Ruby, e, em seguida, executar o comando execute gem install sass na linha de comando para instalar o Sass. Assim como no Node.js, para verificar se a ferramenta Ruby já está instalada no computador, basta digitar o seguinte comando: 
+
+	ruby -v 
+
+É possível também instalar o Sass por meio de um instalador disponibilizado em seu site oficial http://sass-lang.com/install. E para verificar se a ferramenta Sass já está instalada no computador, basta digitar o seguinte comando no terminal ou cmd: 
+
+	sass -v 
+
+Gulp : essa ferramenta é utilizada para lidar com algumas tarefas durante o desenvolvimento. Para instalá-lo, e tendo em vista que o Node.js já se encontra instalado na máquina, basta dar o comando npm install -g gulp.
+Para instalar dependências locais do Web Starter Kit:
+
+	cd web-starter-kit 
+	npm install 
+
+O Gulp é um executador de tarefas que as automatiza durante o desenvolvimento, tentando facilitar o desenvolvimento. Para usar o Gulp normalmente é necessário especificar e configurar suas tarefas no arquivo gulpfile.js, mas, uma vez que o Web Starter Kit já faz isso automaticamente, é possível executar as tarefas do Gulp imediatamente, sem realizar nenhuma configuração adicional. 
+
+O comando gulp server ativará o BrowserSync que está incorporado e configurado no arquivo gulpfile.js. Essa ferramenta permite que o usuário teste sites entre diversos navegadores. Com o BrowserSync, a interação do usuário, como a rolagem, cliques e preenchimento de campos de formulário, será refletida, em tempo real, entre todos os aparelhos conectados. O BrowseSync também inclui um servidor HTTP. Ao executar esse comando, é possível ter acesso ao endereço localhost onde o site poderá ser acessado. 
+
+![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%202%20-%20P%C3%A1gina%20HTML%20com%20servidor%20HTTP.png)
+
+
+O BrowserSync também é responsável por monitorar as mudanças realizadas, incluindo HTML, folhas de estilo e imagens. Quando algum desses arquivos é modificado, o BrowserSync executa a tarefa especificada no gulpfile.js.
+Depois de executar o comando gulp serve, é possível que o sistema exiba uma mensagem de que o BrowserSync não foi encontrado. Se isso ocorrer, basta instalar o arquivo manualmente, através do comando: 
+
+	npm install browser-sync 
+
+Para compilar o projeto: 
+
+	gulp
+
+E para obter um feedback sobre a velocidade de execução do projeto, usa-se o comando a seguir: 
+
+	gulp pagespeed
+
+
+![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%203%20-%20P%C3%A1gina%20de%20velocidade%20de%20execu%C3%A7%C3%A3o%20do%20projeto.png)
+
+
+
