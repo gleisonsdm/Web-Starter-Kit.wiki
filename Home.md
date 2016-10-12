@@ -47,24 +47,27 @@ Além disso, ele engloba um conjunto de ferramentas para facilitar o desenvolvim
 #2.1. Ferramentas 
 
 Abaixo, algumas features são descritas, desta forma, é possível compreender melhor as funcionalidades do sistema.
-Responsive Boilerplate : É uma ferramenta responsável por utilizar um poderoso template de HTML, que permite ao usuário criar interfaces de design mais avançadas. 
+Responsive Boilerplate : 
 
-a. Suporte SSAS : O suporte a SSAS permite utilizar SSAS em CSS com facilidade, podendo se até criar variáveis. Para produzir se pode executar ' gulp serve' ou 'gulp' . 
+a. É uma ferramenta responsável por utilizar um poderoso template de HTML, que permite ao usuário criar interfaces de design mais avançadas. 
 
-b. Otimização de Desempenho : Permite reduzir e concatenar Javascript, CSS, HTML e imagens para ajudar a manter sua página enxuta, ou seja, blocos de código modularizados e de tamanho suficiente para outros desenvolvedores o compreenderem. Executar 'gulp' para criar uma versão otimizada do seu projeto (to / dist). 
+b. Suporte SSAS : O suporte a SSAS permite utilizar SSAS em CSS com facilidade, podendo se até criar variáveis. Para produzir se pode executar ' gulp serve' ou 'gulp' . 
 
-c. Código Linting :  Permite ao usuário executar um programa que irá analisar o código procurando por erros em potencial. JavaScript linting código é feito usando ESLint - uma ferramenta linter conectável para identificar e relatar sobre os padrões em JavaScript. Web Starter Kit usa ESLint com eslint-config-google, que tenta seguir o guia de estilo do Google para JavaScript. 
+c. Otimização de Desempenho : Permite reduzir e concatenar Javascript, CSS, HTML e imagens para ajudar a manter sua página enxuta, ou seja, blocos de código modularizados e de tamanho suficiente para outros desenvolvedores o compreenderem. Executar 'gulp' para criar uma versão otimizada do seu projeto (to / dist). 
 
-d. ES2015 via Babel 6.0 : Suporte adicional ES2015 que utiliza Babel. É possível ativá-lo removendo a linha "only": "gulpfile.babel.js" do arquivo .babelrc. Desta forma, é possível compilar um código e gerar um outro código com suporte para ES5, o que promove o suporte a um determinado navegador. 
+d. Código Linting :  Permite ao usuário executar um programa que irá analisar o código procurando por erros em potencial. JavaScript linting código é feito usando ESLint - uma ferramenta linter conectável para identificar e relatar sobre os padrões em JavaScript. Web Starter Kit usa ESLint com eslint-config-google, que tenta seguir o guia de estilo do Google para JavaScript. 
 
-e. Built-in HTTP Server : É um servidor que permite visualizar seu site localmente enquanto você desenvolve, proporcionando o desenvolvimento interativo. 
+e. ES2015 via Babel 6.0 : Suporte adicional ES2015 que utiliza Babel. É possível ativá-lo removendo a linha "only": "gulpfile.babel.js" do arquivo .babelrc. Desta forma, é possível compilar um código e gerar um outro código com suporte para ES5, o que promove o suporte a um determinado navegador. 
 
-f. Live Browser Reloading : Permite recarregar o navegador e visualizar modificações a qualquer momento em que o código foi editado, sem a necessidade de instalar extensões no navegador. 
+f. Built-in HTTP Server : É um servidor que permite visualizar seu site localmente enquanto você desenvolve, proporcionando o desenvolvimento interativo. 
 
-g. Cross-device Synchronization : Permite recarregar automaticamente, sincronizar cliques e scrolls da forma mais adequada ao seu projeto. É necessário executar o comando 'gule server' e abrir o IP fornecido em outros dispositivos na sua rede.
-Suporte Offline : Utilizando sw-precache, é possível utilizar um serviço de suporte offline quando o destino é um endereço HTTPS. Esta opção facilita o acesso a suporte, tornando-o simples e eficiente. 
+g. Live Browser Reloading : Permite recarregar o navegador e visualizar modificações a qualquer momento em que o código foi editado, sem a necessidade de instalar extensões no navegador. 
 
-h. PageSpeed Insights : Permite se calcular e utilizar métricas para demonstrar como se dará a execução do site em um ambiente mobile ou desktop.
+h. Cross-device Synchronization : Permite recarregar automaticamente, sincronizar cliques e scrolls da forma mais adequada ao seu projeto. É necessário executar o comando 'gule server' e abrir o IP fornecido em outros dispositivos na sua rede. 
+
+i. Suporte Offline : Utilizando sw-precache, é possível utilizar um serviço de suporte offline quando o destino é um endereço HTTPS. Esta opção facilita o acesso a suporte, tornando-o simples e eficiente. 
+
+j. PageSpeed Insights : Permite se calcular e utilizar métricas para demonstrar como se dará a execução do site em um ambiente mobile ou desktop.
 
 
 #2.2. Guia para Estilização Básica 
