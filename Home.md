@@ -13,12 +13,9 @@ Uma ferramenta que facilite o desenvolvimento web, não sendo um framework mas s
 
 Conteúdo:
 
-1. Descrição
-
-2. Principais features
-
-3. Objetivo
-
+1. Descrição 
+2. Principais features 
+3. Objetivo 
 4. Pré-requisitos
 
 5. Instalação
