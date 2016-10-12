@@ -94,9 +94,9 @@ Explorar funcionalidades de diferentes dispositivos no projeto permite aos desen
 
 Para utilizar o Google Web Starter Kit é necessário baixar os arquivos do repositório do Google, mas é aconselhável que algumas ferramentas sejam instaladas, de forma a explorar melhor os recursos do mesmo. Dentre as ferramentas a serem instaladas: 
 
-Git : utiliza-se o github para obter o código através de uma clonagem do repositório, através do pacote Zip. Para tal, basta utilizar o comando git clone no prompt de comando, seguinte da url correspondente ao repositório. Caso o aplicativo do GitHub seja utilizado, basta apertar o botão Clone in Desktop, na página do repositório. 
+* Git : utiliza-se o github para obter o código através de uma clonagem do repositório, através do pacote Zip. Para tal, basta utilizar o comando git clone no prompt de comando, seguinte da url correspondente ao repositório. Caso o aplicativo do GitHub seja utilizado, basta apertar o botão Clone in Desktop, na página do repositório. 
 
-Node.js : algumas das ferramentas utilizadas no Web Starter Kit são para Node.js, como o JSLinter, sendo instaladas através do Node Package Manager (NPM). Para instalar o node, basta acessar a página oficial nodeJS.org e realizar a instalação do mesmo, em sua última versão. 
+* Node.js : algumas das ferramentas utilizadas no Web Starter Kit são para Node.js, como o JSLinter, sendo instaladas através do Node Package Manager (NPM). Para instalar o node, basta acessar a página oficial nodeJS.org e realizar a instalação do mesmo, em sua última versão. 
 
 Para verificar se a ferramenta já está instalada no computador, basta digitar o seguinte comando no terminal ou cmd: 
 
@@ -104,7 +104,7 @@ Para verificar se a ferramenta já está instalada no computador, basta digitar 
 
 Esse comando retorna a versão do node instalada no computador. Caso ela esteja atualizada com relação à última versão lançada isso já será suficiente. Caso contrário, basta instalar a nova versão através da página oficial nodeJS.org. 
 
-Ruby e Sass : o Web Starter Kit usa o gulp-ruby-sass para compilar o Sass em CSS, o que requer tanto o Ruby quanto o Sass para funcionar. Caso o Sistema Operacional utilizado seja o OS X ou Linux, o Ruby já deve estar instalado na máquina. Caso seja Windows, basta usar o RubyInstaller para instalar o Ruby, e, em seguida, executar o comando execute gem install sass na linha de comando para instalar o Sass. Assim como no Node.js, para verificar se a ferramenta Ruby já está instalada no computador, basta digitar o seguinte comando: 
+* Ruby e Sass : o Web Starter Kit usa o gulp-ruby-sass para compilar o Sass em CSS, o que requer tanto o Ruby quanto o Sass para funcionar. Caso o Sistema Operacional utilizado seja o OS X ou Linux, o Ruby já deve estar instalado na máquina. Caso seja Windows, basta usar o RubyInstaller para instalar o Ruby, e, em seguida, executar o comando execute gem install sass na linha de comando para instalar o Sass. Assim como no Node.js, para verificar se a ferramenta Ruby já está instalada no computador, basta digitar o seguinte comando: 
 
 	ruby -v 
 
@@ -112,7 +112,7 @@ Ruby e Sass : o Web Starter Kit usa o gulp-ruby-sass para compilar o Sass em CSS
 
 	sass -v 
 
-Gulp : essa ferramenta é utilizada para lidar com algumas tarefas durante o desenvolvimento. Para instalá-lo, e tendo em vista que o Node.js já se encontra instalado na máquina, basta dar o comando npm install -g gulp.
+* Gulp : essa ferramenta é utilizada para lidar com algumas tarefas durante o desenvolvimento. Para instalá-lo, e tendo em vista que o Node.js já se encontra instalado na máquina, basta dar o comando npm install -g gulp.
 Para instalar dependências locais do Web Starter Kit:
 
 	cd web-starter-kit 
@@ -139,7 +139,22 @@ E para obter um feedback sobre a velocidade de execução do projeto, usa-se o c
 	gulp pagespeed
 
 
-![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%203%20-%20P%C3%A1gina%20de%20velocidade%20de%20execu%C3%A7%C3%A3o%20do%20projeto.png)
+![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%203%20-%20P%C3%A1gina%20de%20velocidade%20de%20execu%C3%A7%C3%A3o%20do%20projeto.png) 
 
+
+Para publicar o site, o comando a seguir deve ser executado, sendo responsável executar as tarefas do Gulp e compilar o projeto em um pacote distribuível dentro de um diretório denominado dist/. Após seguir esses passos o site já estará pronto para ser enviado ao cliente.
+
+	gulp deploy
+
+###4.2 Browsers 
+
+Atualmente o Web Starter Kit suporta as duas últimas versões de cada navegador listado a seguir. Isso significa que a ferramenta funciona melhor em cada um desses navegadores, sem garantir que em outros browsers a experiência de uso será adequada.
+
+* Chrome
+* Edge
+* Firefox
+* Safari
+* Opera
+* Internet Explorer 9+
 
 
