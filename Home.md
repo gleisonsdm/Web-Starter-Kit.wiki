@@ -347,7 +347,8 @@ Além disto, a abstração dos problemas conhecidos no domínio é claramente um
 
 O nível de detalhamento necessário para utilizar o sistema pode ser devidamente explorado. Arquivos contendo como utilizar a ferramenta de forma simples podem ser encontrados, assim como é possível compreender como a ferramenta funciona. 
 
----
+--- 
+
 ##13. Arquitetura 
 
 O Web Starter Kit utiliza a tecnologia cliente/servidor. Neste tipo de arquitetura, o processamento da informação é dividido em módulos ou processos distintos. Um processo é responsável pela manutenção da informação (servidores) e outros responsáveis pela obtenção dos dados (os clientes). 
@@ -382,8 +383,21 @@ O padrão de Modelo-Visão-Controlador separa a interação dos dados do sistema
 * Componente Controlador: gerencia a interação do usuário e passa essas interações para a Visão e o Modelo.
 
 ![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%208%20-%20A%20arquitetura%20de%20aplica%C3%A7%C3%B5es%20web%20usando%20o%20padr%C3%A3o%20MVC.png)
-> *Imagem 8 - A arquitetura de aplicações web usando o padrão MVC 
-http://images.slideplayer.com.br/11/3449504/slides/slide_6.jpg*
+> *Imagem 8 - A arquitetura de aplicações web usando o padrão MVC*
 
+---
+
+##14. Referências
+* Google Developers: 
+https://developers.google.com/web/fundamentals/getting-started/web-starter-kit/?hl=pt-br
+* Git Hub - Web Starter Kit:
+https://github.com/google/web-starter-kit
+* Web Design Tutplus:
+https://webdesign.tutsplus.com/pt/tutorials/get-up-and-running-with-google-web-starter-kit--cms-21495
+https://webdesign.tutsplus.com/tutorials/the-command-line-for-web-design-scaffolding-new-projects--cms-23456
+* Tableless:
+http://tableless.com.br/google-web-starter-kit/
+* Wikipedia - Software Architecture:
+https://en.wikipedia.org/wiki/Software_architecture
 
 
