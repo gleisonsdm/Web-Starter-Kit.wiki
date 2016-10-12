@@ -325,8 +325,7 @@ scripts: Arquivos de processamento javascript necessários a ferramenta (possui 
 * images: Arquivos visuais (imagens) utilizadas pela ferramenta estão agrupados aqui.
 * touch: Imagens com o propósito de ser utilizadas em alguns dispositivos como icones são agrupados aqui. 
 
---------------------------------------- 
-
+- - - 
 * diretório base
   * app
     * imagens
@@ -335,8 +334,7 @@ scripts: Arquivos de processamento javascript necessários a ferramenta (possui 
       * sw
     * styles
   * docs 
-
----------------------------------------
+- - - 
 
 
 
