@@ -172,5 +172,6 @@ package.json | lista metadados e de dependências do projeto;
 gulpfile.js | arquivo de automatização que contém configurações necessárias para executar as tarefas do Gulp;
 app | diretório onde todos os códigos não minimizados ficarão.
 
+"Fonte:"Tabela 1 - conteúdo geral do diretório web-starter-kit
 
 
