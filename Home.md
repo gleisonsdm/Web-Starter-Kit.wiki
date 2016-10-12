@@ -155,6 +155,14 @@ Atualmente o Web Starter Kit suporta as duas últimas versões de cada navegador
 * Firefox
 * Safari
 * Opera
-* Internet Explorer 9+
+* Internet Explorer 9+ 
+
+##5. Instalação
+Para realizar a instalação do Web Started Kit, basta utilizar clonar o repositório correspondente à ferramenta do Git Hub, através do seguinte comando: 
+
+	git clone https://github.com/google/web-starter-kit.git
+
+Ao entrar no diretório "web-starter-kit" gerado, encontramos os seguintes arquivos e pastas:
+
 
 
