@@ -44,7 +44,7 @@ Além disso, ele engloba um conjunto de ferramentas para facilitar o desenvolvim
 
 ##2. Principais features 
 
-#2.1. Ferramentas 
+###2.1. Ferramentas 
 
 Abaixo, algumas features são descritas, desta forma, é possível compreender melhor as funcionalidades do sistema.
 Responsive Boilerplate : 
@@ -70,7 +70,7 @@ i. Suporte Offline : Utilizando sw-precache, é possível utilizar um serviço d
 j. PageSpeed Insights : Permite se calcular e utilizar métricas para demonstrar como se dará a execução do site em um ambiente mobile ou desktop.
 
 
-#2.2. Guia para Estilização Básica 
+###2.2. Guia para Estilização Básica 
 
 O Web Starter Kit provê um Guia de Estilos para auxiliar o desenvolver a começar o seu projeto, já que é construído a partir dos estilos dos elementos e componentes mais comuns, como tipografia, botões, links, tabelas, ícones e grades (grid). 
 
