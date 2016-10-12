@@ -312,4 +312,27 @@ Enquanto o comando serve estiver sendo executado, qualquer alteração realizada
 
 ---
 
-##11. Módulos
+##11. Módulos 
+
+O projeto possui um modularização bem definida, contendo pastas onde é possível observar a divisão e atribuição de tarefas específicas. Para demonstrar a divisão de funções a partes específicas, pode-se citar: 
+
+* diretório base: Unidade que contém todo o projeto, possui duas sub-tarefas principais que podem ser divididas e associadas para as equipes ('app' e 'docs'). 
+* docs: Diretório com os arquivos necessários para utilizar a ferramenta. Entretanto, existe um arquivo específico para cada necessidade.
+* app: Pasta que contém os arquivos fonte da ferramenta. Dividido em imagens, scripts e styles. Além disto, alguns arquivos com código estão agrupados.
+* styles: Arquivos que definem o layout e o estilo dos documentos são agrupados aqui.
+scripts: Arquivos de processamento javascript necessários a ferramenta (possui um subdiretório sw).
+* sw: Os arquivos aqui agrupados permitem fazer caching em tempo de execução (uma tarefa específica).
+* images: Arquivos visuais (imagens) utilizadas pela ferramenta estão agrupados aqui.
+* touch: Imagens com o propósito de ser utilizadas em alguns dispositivos como icones são agrupados aqui. 
+
+	* diretório base
+	  * app
+	    * imagens
+	      * touch
+	    * scripts
+	      * sw
+	    * styles
+	  * docs
+
+
+
