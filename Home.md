@@ -249,10 +249,10 @@ Com relação aos membros desenvolvedores, os dois principais, com respectivamen
 Abaixo, uma breve descrição das principais Releases do software, sendo que a cada Release pode-se acompanhar a evolução do projeto: 
 * Release 0.6.0 : Nesta release, Web Started Kit foi completamente refatorado e repensado para utilizar o material Design Lite. O modelo padronizado é o modelo apenas textual, que acompanha o material Design Spec e é testado para integração a diversos dispositivos. Você pode utilizar números dos templates MDL ou customizar o design default para que a aplicação que está sendo desenvolvida possa atender as necessidades propostas.
 * 0.6.1 : Esta release de manutenção corrige diversos erros, entre eles pode se destacar:
-** Substituição de minifiers (compressores) obsoletos com 'gulp-cssnano' e 'gulp-htmlmin'.
-** Atualização dos comandos doc para explicar as diferenças SW na configuração sw-precache.
-** Correção da localização dos arquivos main.js e main.css
-** Não utilização de importações de módulo que não são realmente utilizadas no projeto.
+* * Substituição de minifiers (compressores) obsoletos com 'gulp-cssnano' e 'gulp-htmlmin'.
+* * Atualização dos comandos doc para explicar as diferenças SW na configuração sw-precache.
+* * Correção da localização dos arquivos main.js e main.css
+* * Não utilização de importações de módulo que não são realmente utilizadas no projeto.
 * 0.6.3 : Esta release que permite o Download da ferramenta. Nesta release, vale destacar as múltiplas correções que permitem configurar a relação trabalho servidor. Outro avanço importante foi a criação de mecanismos que evitam a criação de scripts em um nível acima da raiz do projeto.
 * 0.6.4 : Última release com os códigos atualizados disponíveis, permite fazer o Download da última versão estável da ferramenta.
 
