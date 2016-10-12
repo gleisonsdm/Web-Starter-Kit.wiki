@@ -208,12 +208,15 @@ main.css  | folha de estilos principal;
 components | pasta com módulos de CSS
 > *Tabela 3 - conteúdo do diretório web-starter-kit/styles*
 
+---
 
 ##6. Linguagem de Programação
 Dentre as linguagens utilizadas, podem ser citadas as seguintes:
 * HTML (HyperText Markup Language) : Linguagem de marcação utilizada para produzir programas em interface web.
 * CSS (Cascading Style Sheets) : Linguagem utilizada para definir o estilo de páginas escritas em uma linguagem de marcação.
 * JavaScript : Uma linguagem de programação interpretada. Comumente utilizada para retratar e executar eventos complexos.
+
+---
 
 ##7. Equipe de desenvolvimento 
 
@@ -226,6 +229,12 @@ Desde o dia 6 de abril de 2014, até o dia 2 de outubro de 2016, a ferramenta te
 ![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%204%20-%20quantidade%20de%20membros%20colaboradores%20por%20tempo.png)
 > *Imagem 4 - quantidade de membros colaboradores por tempo* 
 
+Com relação aos membros desenvolvedores, os dois principais, com respectivamente 234 e 90 contribuições, foram os usuários Addy Osmani e Sindre Sorhus. Os outros 68 contribuidores contribuíram variando entre 1 e 18 relatos para adição ou modificação da ferramenta.
 
+![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%205%20-%20contribui%C3%A7%C3%A3o%20x%20tempo%20do%20usu%C3%A1rio%20mais%20colaborativo.png)
+> *Imagem 5 - contribuição x tempo do usuário mais colaborativo* 
+
+![](https://github.com/gleisonsdm/Web-Starter-Kit/blob/master/Imagem%206%20-%20contribui%C3%A7%C3%A3o%20x%20tempo%20do%20segundo%20usu%C3%A1rio%20mais%20colaborativo.png)
+> *Imagem 6 - contribuição x tempo do segundo usuário mais colaborativo* 
 
 
